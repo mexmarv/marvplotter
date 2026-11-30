@@ -42,6 +42,14 @@ The **CCloud** directory contains the ready-to-use files. To download everything
 
 No electronics surgery or custom firmware is part of this workflow. The holder is rigid: **no spring or automatic pressure compensation**. Light contact matters. We're holding a pen, not assembling a submarine.
 
+## New: clean outlines and solid fills, without DrawingBot
+
+**[MarvPlotter Studio](studio/README.md)** is a free standalone page: load a PNG/JPG → choose outline/fill → preview → export movement-only K2 G-code. Download this repository, then open `studio/index.html` in your browser. A single-file copy is included as [`CCloud/MarvPlotter_Studio.html`](CCloud/MarvPlotter_Studio.html).
+
+It offers outline-only, solid hatch fill, and fill-plus-outline, with pen width, spacing, angle, threshold and drawing size controls. White holes stay empty. It uses the same measured canvas and Z20/Z21 export contract.
+
+**New converter: engine/export tests passed; browser workflow and physical plotting are pending.** See [Studio verification and limitations](studio/README.md#verification-status). The established DrawingBot workflow below remains available.
+
 ## The workflow: print → fit → draw
 
 > **Pen out for all homing, leveling and setup.** Insert it only after the setup job finishes, the head stops and cooldown completes. Once fitted, do not home again or start an ordinary 3D print.
