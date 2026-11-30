@@ -1,10 +1,12 @@
 # MarvPlotter Studio
 
-A free, local SVG/image-to-G-code page for the **standard Creality K2**. No install, account, runtime download or image upload. A geometry library is bundled inside the HTML. It is independent of DrawingBot; it does not add paid algorithms to DrawingBot Free.
+A free, local SVG/image-to-G-code page for the **standard Creality K2**. No install, account or image upload. Images are processed on your device, including on the live site. A geometry library is bundled inside the HTML. It is independent of DrawingBot; it does not add paid algorithms to DrawingBot Free.
 
 ## Open it
 
-Download the repository with **Code → Download ZIP**, extract it and open `studio/index.html` in a current desktop browser. The identical `CCloud/MarvPlotter_Studio.html` is a standalone copy: download it and open it directly. You do not need a server or internet connection.
+**[Launch MarvPlotter Studio](https://mexmarv.github.io/marvplotter/studio/)** in your browser. No HTML download is needed.
+
+Offline alternative: Download the repository with **Code → Download ZIP**, extract it and open `studio/index.html` in a current desktop browser. The identical `CCloud/MarvPlotter_Studio.html` is a standalone copy: download it and open it directly. You do not need a server or internet connection.
 
 1. Load a **genuine vector SVG** for crisp logos, architectural plans or car/aircraft diagrams. Or click **Try a vector floor plan**. PNG/JPG/WebP raster inputs remain available separately.
 2. Choose **Lines + solid fills** to follow SVG stroked paths once and fill painted regions with parallel strokes plus finishing contours. **Outline only** traces SVG centerlines and fill boundaries without hatching; **Solid fill only** omits stroke-only lines.

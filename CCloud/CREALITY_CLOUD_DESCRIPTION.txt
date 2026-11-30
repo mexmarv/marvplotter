@@ -12,7 +12,9 @@ First, 3D-print the WHOLE replacement case using the included 3MF. The pen guide
 You will also need the 5 x 3 mm magnets for the snap-on case. Grab two M3 screws with large heads for easy tightening, a STABILO 0.5 mm pen, some smooth paper and tape. Check the actual pen barrel fits, and tighten gently: we're holding a pen, not assembling a submarine.
 
 NEW: MARVPLOTTER STUDIO
-A free standalone page for crisp SVG drawings, not just sketch lines. Download from GitHub (Code → Download ZIP), extract, then open studio/index.html. Or open the standalone MarvPlotter_Studio.html. Nothing to install; images stay on your computer.
+A free live page for crisp SVG drawings, not just sketch lines.
+OPEN STUDIO: https://mexmarv.github.io/marvplotter/studio/
+No HTML download or installation is needed. Images stay on your device. For offline use, download the GitHub project and open studio/index.html, or use the standalone MarvPlotter_Studio.html.
 
 Load SVG → Lines + solid fills → Generate pen paths → Download .gcode → K2 MarvPlotter → Jobs → Print.
 
@@ -62,7 +64,8 @@ SVG SOFTWARE CHECK
 The SVG importer, preview, worker and export passed a local macOS WebKit check. Geometry and G-code validation passed. The new Studio SVG output has not yet had a physical plot test; the shared photos show my earlier Creality/Alpura tests.
 
 DOWNLOAD THE FREE TOOLS
-MarvPlotter Studio and code: https://github.com/mexmarv/marvplotter/tree/main/studio
+Open MarvPlotter Studio (live): https://mexmarv.github.io/marvplotter/studio/
+Studio source and offline files: https://github.com/mexmarv/marvplotter/tree/main/studio
 DrawingBotV3 Free: https://drawingbotv3.com/free-downloads/
 Creality Print: https://www.creality.com/download
 DrawingBot export help: https://docs.drawingbotv3.com/en/latest/exportsettings.html

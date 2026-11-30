@@ -3,6 +3,7 @@
 ![MarvPlotter: print the case, fit a pen, give your K2 a creative side quest](docs/assets/plotter-flow.svg)
 
 <p align="center">
+  <a href="https://mexmarv.github.io/marvplotter/studio/"><img alt="Open live MarvPlotter Studio" src="https://img.shields.io/badge/Open_Live-MarvPlotter_Studio-163F36?style=for-the-badge"></a>
   <a href="https://www.crealitycloud.com/model-detail/pen-plotter-marvplotter?profileId=6b0ccb3de43c5abe1b8c0685"><img alt="Find it on Creality Cloud" src="https://img.shields.io/badge/Creality_Cloud-Print_the_model-27AE60?style=for-the-badge"></a>
   <a href="https://github.com/mexmarv/marvplotter/tree/main/CCloud"><img alt="Get the project files" src="https://img.shields.io/badge/Download-Project_files-163F36?style=for-the-badge"></a>
   <a href="CCloud/K2_MarvPlotter_Guide.pdf"><img alt="Illustrated PDF guide" src="https://img.shields.io/badge/Read-Illustrated_guide-297E65?style=for-the-badge"></a>
@@ -23,7 +24,7 @@ Your printer already makes things. Now let it doodle, too. MarvPlotter is a comp
 
 ## Start here
 
-**[Get the project files](https://github.com/mexmarv/marvplotter/tree/main/CCloud)** · **[Read the illustrated PDF](CCloud/K2_MarvPlotter_Guide.pdf)** · **[Get the model on Creality Cloud](https://www.crealitycloud.com/model-detail/pen-plotter-marvplotter?profileId=6b0ccb3de43c5abe1b8c0685)**
+**[Open MarvPlotter Studio](https://mexmarv.github.io/marvplotter/studio/)** · **[Get the project files](https://github.com/mexmarv/marvplotter/tree/main/CCloud)** · **[Read the illustrated PDF](CCloud/K2_MarvPlotter_Guide.pdf)** · **[Get the model on Creality Cloud](https://www.crealitycloud.com/model-detail/pen-plotter-marvplotter?profileId=6b0ccb3de43c5abe1b8c0685)**
 
 The **CCloud** directory contains the ready-to-use files. To download everything, use **Code → Download ZIP** at the top of this repository, then open the `CCloud` folder. Keep it together. Open `START_HERE.html` locally, or read the PDF directly here on GitHub. The HTML includes the screenshots, working links and drawing video.
 
@@ -44,7 +45,7 @@ No electronics surgery or custom firmware is part of this workflow. The holder i
 
 ## New: crisp SVG line following and solid fills
 
-**[MarvPlotter Studio](studio/README.md)** is a free standalone page: load a **vector SVG** → follow original lines and fill shapes → preview → export movement-only K2 G-code. PNG/JPG raster tracing remains available. Download this repository, then open `studio/index.html` in your browser. A single-file copy is included as [`CCloud/MarvPlotter_Studio.html`](CCloud/MarvPlotter_Studio.html).
+**[MarvPlotter Studio](studio/README.md)** is a free standalone page: load a **vector SVG** → follow original lines and fill shapes → preview → export movement-only K2 G-code. PNG/JPG raster tracing remains available. **[Open it live](https://mexmarv.github.io/marvplotter/studio/)**—no HTML download required. You can still download the repository and open `studio/index.html` offline. A single-file copy is included as [`CCloud/MarvPlotter_Studio.html`](CCloud/MarvPlotter_Studio.html).
 
 For architectural plans, car/aircraft diagrams and logos, choose **Lines + solid fills**: SVG stroked paths stay single pen lines, while filled shapes get dense geometric hatching with holes preserved. Curves, arcs, transforms and uniformly scaled dashes are supported. Try the built-in vector floor plan or [clean Creality SVG](studio/examples/Creality_Clean_Lines.svg). Convert text and unsupported effects to paths before import. Set the output width explicitly; architectural scale is not automatic. It uses the same measured canvas and Z20/Z21 export contract.
 
