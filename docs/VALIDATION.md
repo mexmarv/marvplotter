@@ -35,3 +35,7 @@ Use the PDF/HTML for the complete sequence. The static validator cannot verify p
 ## Creality Cloud preset filename correction
 
 Both DrawingBot presets are also supplied as byte-identical `.txt` files for Creality Cloud uploads. The PDF, HTML and README explain renaming them to `.json` before import, showing filename extensions and avoiding `.json.txt`. GitHub users may import the original `.json` files directly. No preset settings or motion commands changed.
+
+## Printer command download extensions
+
+The PDF/HTML quick start, pen setup and upload instructions now explicitly require renaming Cloud downloads `01_Calibrate_NO_PEN.txt` to `01_Calibrate_NO_PEN.gcode` and `02_Creality_Filled.txt` to `02_Creality_Filled.gcode` before K2 MarvPlotter → Jobs → Print. The README shows both mappings and filename-extension visibility steps. Command bytes and manufacturing projects remain unchanged.

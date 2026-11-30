@@ -13,6 +13,8 @@ You will also need the 5 x 3 mm magnets for the snap-on case. Grab two M3 screws
 
 THE SIMPLE WORKFLOW
 
+CREALITY CLOUD DOWNLOADS: rename 01_Calibrate_NO_PEN.txt to 01_Calibrate_NO_PEN.gcode and 02_Creality_Filled.txt to 02_Creality_Filled.gcode before uploading through K2 MarvPlotter → Jobs → Print. Replace the .txt extension; do not leave .gcode.txt. Show filename extensions and leave the command contents unchanged. GitHub includes .gcode copies ready to use.
+
 1. Add an Other / Octo-Klipper device in Creality Print and name it K2 MarvPlotter. The included guide walks through the connection using your own printer details.
 2. With the pen removed, run 01_Calibrate_NO_PEN.gcode through K2 MarvPlotter → Details → Jobs → Print. It homes XY, then Z, turns heaters off, waits for cooldown and parks at the front-right fitting point. Let it FINISH before inserting the pen. Stock homing may heat or clean during this pen-out stage.
 3. Fit the pen with light contact at the setup height. Increase Z by 1 mm to lower the bed, then replace the sacrificial fitting sheet with clean paper of the same thickness. Keep the top of the pen clear of the moving cable. No more homing with the pen fitted.

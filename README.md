@@ -66,6 +66,18 @@ This uses the services already available on the tested machine. It is **not** a 
 
 ### 3. Run pen-out setup, then fit the pen
 
+**Creality Cloud supplies these command files as `.txt`. Rename them before uploading through K2 MarvPlotter → Jobs → Print:**
+
+| Creality Cloud download | Rename to before Jobs upload |
+| :--- | :--- |
+| [`01_Calibrate_NO_PEN.txt`](CCloud/01_Calibrate_NO_PEN.txt) | `01_Calibrate_NO_PEN.gcode` |
+| [`02_Creality_Filled.txt`](CCloud/02_Creality_Filled.txt) | `02_Creality_Filled.gcode` |
+
+Show filename extensions, then **replace `.txt` with `.gcode`**. Do not append it or leave `.gcode.txt`, and do not change the command contents. On Windows: **File Explorer → View → Show → File name extensions**. On Mac: **Finder → Settings → Advanced → Show all filename extensions**. The GitHub `.gcode` copies are ready to upload directly.
+
+These are printer command files. The two DrawingBot preset `.txt` files described below must instead be renamed to **`.json`** and imported into DrawingBot.
+
+
 1. If needed, run normal **Auto Leveling from the LCD** with pen and paper removed and the build plate installed. No leveling G-code is supplied.
 2. With pen removed, plate clear and hands out, upload [`01_Calibrate_NO_PEN.gcode`](CCloud/01_Calibrate_NO_PEN.gcode) through **K2 MarvPlotter → Jobs**. Click the file and choose **Print**.
 3. The file homes **XY, then Z**, switches heaters off, waits until nozzle and bed are no hotter than **40°C**, and parks front-right at the fitting height. Stock Z homing may clean or heat during this pen-out phase.
@@ -77,7 +89,7 @@ The fitting height is **Z20**, and drawing files lift to **Z21**. This places th
 
 ### 4. Try Creality, then create with Alpura
 
-For a prepared clean first drawing, upload [`02_Creality_Filled.gcode`](CCloud/02_Creality_Filled.gcode): a 60 mm Creality logo with dense fill and finishing outlines.
+For a prepared clean first drawing, rename `02_Creality_Filled.txt` to `02_Creality_Filled.gcode` if downloaded from Creality Cloud, then upload [`02_Creality_Filled.gcode`](CCloud/02_Creality_Filled.gcode): a 60 mm Creality logo with dense fill and finishing outlines.
 
 For the complete **DrawingBot Free PNG → G-code** example, use Alpura:
 
@@ -149,7 +161,7 @@ US Letter paper is 215.9 × 279.4 mm, longer than the 260 mm bed. Trim depth if 
 | [`tools/validate_drawing.py`](tools/validate_drawing.py) | Local static check for this movement-only drawing format; it does not connect to a printer |
 | [Validation notes](docs/VALIDATION.md) | What was checked, physically tested and still needs care |
 
-The `.txt` copies of setup/Creality commands are preserved for sharing; use the matching **`.gcode`** files when uploading jobs. The 3MF files are manufacturing projects, not drawing paths.
+The setup and Creality drawing `.txt` downloads must be renamed to the exact **`.gcode`** filenames above before uploading through **K2 MarvPlotter → Jobs → Print**. GitHub also includes ready-to-use `.gcode` copies. The 3MF files are manufacturing projects, not drawing paths.
 
 ## A few things that matter
 
