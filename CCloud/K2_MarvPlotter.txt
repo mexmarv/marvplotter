@@ -1,0 +1,25 @@
+{
+  "presetType": "gcode_settings",
+  "version": "2.0",
+  "presetSubType": "User",
+  "presetName": "K2_MarvPlotter_Z20_20mm",
+  "enabled": true,
+  "userCreated": true,
+  "data": {
+    "settings": {
+      "gcodeCommentType": "Semi-Colons ;",
+      "gcodePenDownCode": "G0 Z20 F180\nG1 F1200",
+      "gcodeStartLayerCode": "",
+      "gcodeStartCode": "; K2_MarvPlotter - Creality Print Other / Fluidd Jobs\n; Already homed; pen fitted lightly at Z20. No homing with pen.\nG21\nG90\nG0 Z21 F180\nG0 F600",
+      "gcodeEndCode": "G0 Z21 F180\nM400",
+      "gcodeOffsetY": "11.0",
+      "gcodeOffsetX": "45.0",
+      "gcodeEnableFlattening": "true",
+      "gcodeEndLayerCode": "",
+      "gcodeUnits": "mm",
+      "gcodePenUpCode": "G0 Z21 F180\nG0 F600",
+      "gcodeCenterZeroPoint": "false",
+      "gcodeCurveFlatness": "0.05"
+    }
+  }
+}

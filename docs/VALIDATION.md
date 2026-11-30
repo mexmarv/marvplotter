@@ -31,3 +31,7 @@ The 195 × 244 mm canvas derives from owner-positioned pen-tip corner checks, re
 Z20 is a pen-fitting reference, not a universal physical tip height. Bed-mesh compensation can change reported physical Z. Fit against the actual paper, keep cable clearance, and keep the pen out during homing or ordinary printer routines.
 
 Use the PDF/HTML for the complete sequence. The static validator cannot verify paper placement, pen pressure, cable clearance, firmware-added actions or the printer's current state.
+
+## Creality Cloud preset filename correction
+
+Both DrawingBot presets are also supplied as byte-identical `.txt` files for Creality Cloud uploads. The PDF, HTML and README explain renaming them to `.json` before import, showing filename extensions and avoiding `.json.txt`. GitHub users may import the original `.json` files directly. No preset settings or motion commands changed.

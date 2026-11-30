@@ -25,7 +25,7 @@ WHAT'S IN THE FOLDER?
 
 • Complete-case 3MF and matching STL.
 • Pen-out setup G-code and ready-to-run Creality / Alpura drawings.
-• DrawingBot Free area and G-code presets.
+• DrawingBot Free area and G-code presets as .txt for Creality Cloud. Rename K2_Drawing_Area.txt to K2_Drawing_Area.json and K2_MarvPlotter.txt to K2_MarvPlotter.json before importing. Replace the extension; do not leave .json.txt. GitHub also includes the original .json files, which can be imported directly.
 • Alpura PNG and a saved DrawingBot example project.
 • Detailed English HTML and PDF instructions, with screenshots, paper placement, export steps and command explanations.
 • Creality logo reference, real Creality drawing photos, contact-check tests and drawing video.

@@ -81,6 +81,16 @@ For a prepared clean first drawing, upload [`02_Creality_Filled.gcode`](CCloud/0
 
 For the complete **DrawingBot Free PNG → G-code** example, use Alpura:
 
+**Downloaded from Creality Cloud? Rename the preset files first.** Cloud copies use `.txt`; DrawingBot imports the same contents as `.json`:
+
+| Creality Cloud download | Rename to before importing |
+| :--- | :--- |
+| [`K2_Drawing_Area.txt`](CCloud/K2_Drawing_Area.txt) | `K2_Drawing_Area.json` |
+| [`K2_MarvPlotter.txt`](CCloud/K2_MarvPlotter.txt) | `K2_MarvPlotter.json` |
+
+Show filename extensions before renaming: **Windows File Explorer → View → Show → File name extensions**, or **Mac Finder → Settings → Advanced → Show all filename extensions**. Replace `.txt` with `.json`; do not leave `.json.txt`. Do not edit the contents. If you downloaded the `.json` originals from GitHub, use them directly.
+
+
 1. Import [`K2_Drawing_Area.json`](CCloud/K2_Drawing_Area.json) under **Drawing Area → Presets → Import Preset**. Select **K2_MarvPlotter_195x244**.
 2. Confirm **Use Original Sizing OFF**, units **mm**, **195 × 244**, zero padding and **Scale to fit**. Check the current project even if defaults are set.
 3. In **File → Preferences → Export Settings → GCode → Presets**, import [`K2_MarvPlotter.json`](CCloud/K2_MarvPlotter.json). Select **K2_MarvPlotter_Z20_20mm**.
