@@ -39,3 +39,7 @@ Both DrawingBot presets are also supplied as byte-identical `.txt` files for Cre
 ## Printer command download extensions
 
 The PDF/HTML quick start, pen setup and upload instructions now explicitly require renaming Cloud downloads `01_Calibrate_NO_PEN.txt` to `01_Calibrate_NO_PEN.gcode` and `02_Creality_Filled.txt` to `02_Creality_Filled.gcode` before K2 MarvPlotter → Jobs → Print. The README shows both mappings and filename-extension visibility steps. Command bytes and manufacturing projects remain unchanged.
+
+## MarvPlotter Studio SVG update
+
+Studio now follows SVG centerlines and geometrically fills painted regions, retaining holes, white cutouts, transforms, curve subpaths and uniform-scale dashes. SVG import, worker processing, path preview, unsupported-text rejection and export passed a local macOS WebKit integration check; exported plan G-code passed the existing validator. Generated code keeps Z20/Z21, 20 mm/s ink and measured XY bounds. No new physical plot or printer connection was performed. PDF/HTML and Cloud copy describe the SVG-first workflow with DrawingBot retained as a raster alternative.

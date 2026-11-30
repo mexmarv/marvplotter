@@ -42,13 +42,13 @@ The **CCloud** directory contains the ready-to-use files. To download everything
 
 No electronics surgery or custom firmware is part of this workflow. The holder is rigid: **no spring or automatic pressure compensation**. Light contact matters. We're holding a pen, not assembling a submarine.
 
-## New: clean outlines and solid fills, without DrawingBot
+## New: crisp SVG line following and solid fills
 
-**[MarvPlotter Studio](studio/README.md)** is a free standalone page: load a PNG/JPG → choose outline/fill → preview → export movement-only K2 G-code. Download this repository, then open `studio/index.html` in your browser. A single-file copy is included as [`CCloud/MarvPlotter_Studio.html`](CCloud/MarvPlotter_Studio.html).
+**[MarvPlotter Studio](studio/README.md)** is a free standalone page: load a **vector SVG** → follow original lines and fill shapes → preview → export movement-only K2 G-code. PNG/JPG raster tracing remains available. Download this repository, then open `studio/index.html` in your browser. A single-file copy is included as [`CCloud/MarvPlotter_Studio.html`](CCloud/MarvPlotter_Studio.html).
 
-It offers outline-only, solid hatch fill, and fill-plus-outline, with pen width, spacing, angle, threshold and drawing size controls. White holes stay empty. It uses the same measured canvas and Z20/Z21 export contract.
+For architectural plans, car/aircraft diagrams and logos, choose **Lines + solid fills**: SVG stroked paths stay single pen lines, while filled shapes get dense geometric hatching with holes preserved. Curves, arcs, transforms and uniformly scaled dashes are supported. Try the built-in vector floor plan or [clean Creality SVG](studio/examples/Creality_Clean_Lines.svg). Convert text and unsupported effects to paths before import. Set the output width explicitly; architectural scale is not automatic. It uses the same measured canvas and Z20/Z21 export contract.
 
-**New converter: engine/export tests passed; browser workflow and physical plotting are pending.** See [Studio verification and limitations](studio/README.md#verification-status). The established DrawingBot workflow below remains available.
+**SVG geometry, importer, preview and export passed a local macOS WebKit check and the G-code validator. Physical plotting of the new converter remains pending.** See [Studio verification and limitations](studio/README.md#verification-status). The established DrawingBot workflow below remains available.
 
 ## The workflow: print → fit → draw
 
