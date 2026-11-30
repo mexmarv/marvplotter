@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.crealitycloud.com/model-detail/pen-plotter-marvplotter?profileId=6b0ccb3de43c5abe1b8c0685"><img alt="Find it on Creality Cloud" src="https://img.shields.io/badge/Creality_Cloud-Print_the_model-27AE60?style=for-the-badge"></a>
-  <a href="https://github.com/mexmarv/marvplotter/releases/latest"><img alt="Download the complete kit" src="https://img.shields.io/badge/Download-Complete_kit-163F36?style=for-the-badge"></a>
+  <a href="https://github.com/mexmarv/marvplotter/tree/main/CCloud"><img alt="Get the project files" src="https://img.shields.io/badge/Download-Project_files-163F36?style=for-the-badge"></a>
   <a href="CCloud/K2_MarvPlotter_Guide.pdf"><img alt="Illustrated PDF guide" src="https://img.shields.io/badge/Read-Illustrated_guide-297E65?style=for-the-badge"></a>
 </p>
 
@@ -23,9 +23,9 @@ Your printer already makes things. Now let it doodle, too. MarvPlotter is a comp
 
 ## Start here
 
-**[Download the complete kit](https://github.com/mexmarv/marvplotter/releases/latest)** · **[Read the illustrated PDF](CCloud/K2_MarvPlotter_Guide.pdf)** · **[Get the model on Creality Cloud](https://www.crealitycloud.com/model-detail/pen-plotter-marvplotter?profileId=6b0ccb3de43c5abe1b8c0685)**
+**[Get the project files](https://github.com/mexmarv/marvplotter/tree/main/CCloud)** · **[Read the illustrated PDF](CCloud/K2_MarvPlotter_Guide.pdf)** · **[Get the model on Creality Cloud](https://www.crealitycloud.com/model-detail/pen-plotter-marvplotter?profileId=6b0ccb3de43c5abe1b8c0685)**
 
-The release ZIP contains the ready-to-use `CCloud` folder. Keep it together. Open `START_HERE.html` locally, or read the PDF directly here on GitHub. The HTML includes the screenshots, working links and drawing video.
+The **CCloud** directory contains the ready-to-use files. To download everything, use **Code → Download ZIP** at the top of this repository, then open the `CCloud` folder. Keep it together. Open `START_HERE.html` locally, or read the PDF directly here on GitHub. The HTML includes the screenshots, working links and drawing video.
 
 <p align="center"><a href="CCloud/K2_MarvPlotter_Guide.pdf"><img src="docs/assets/guide-preview.png" alt="The illustrated MarvPlotter field guide" width="440"></a></p>
 
