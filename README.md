@@ -20,9 +20,11 @@ At the end of each new drawing the pen lifts to **Z21.4** (1.4 mm clearance), th
 
 For another sheet of the same thickness, **you do not need setup again** if the printer stayed powered, **XYZ still show homed**, the pen clamp has not moved, and no axis lost position. Secure the paper and run the next updated drawing: its first move returns to Z21.4, then it travels and draws. **Do not press Home with the pen installed.**
 
+**After Cancel, check again:** the K2 cleared XYZ homing in my Hilochic test. If no longer homed, remove the pen, rerun setup and refit. Never home with the pen installed.
+
 If the printer restarted, motors were disabled by idle timeout, an emergency stop/reference loss occurred, the pen/paper thickness changed, or you cannot confirm the reference: **remove the pen, run pen-out setup and fit again**. Nothing in these files disables motors or changes idle-timeout settings. See [Klipper idle-timeout behavior](https://www.klipper3d.org/Config_Reference.html#idle_timeout).
 
-The fitting location is now **X239 / Y25 / Z20**, moving it **19 mm toward the back** from Y6 for easier access to the cover and pen. That revised position and the new removal move have not been physically tested in this update.
+The fitting location is now **X239 / Y25 / Z20**, moving it **19 mm toward the back** from Y6 for easier access to the cover and pen. The revised fitting setup and 1.4 mm lift were used for the successful Hilochic tests. Let the final bed-removal move finish before reaching in.
 
 ## Download just what you need
 
@@ -39,26 +41,28 @@ The website offers direct file downloads. **Code → Download ZIP** downloads th
 
 ## Speed and export settings
 
-- **20 mm/s for drawing AND lifted XY travel**, in Studio, the supplied DrawingBot preset and drawing samples. `F1200` = 20 mm/s.
-- Studio offers **30 mm/s** (`F1800`) as an optional faster setting for both XY modes. It has not yet had a physical plot test.
+- **Studio: 20 mm/s default; 30 and 50 mm/s options**, for drawing AND lifted XY travel. `F1200` / `F1800` / `F3000` respectively.
+- **DrawingBot preset: 50 mm/s** (`F3000`) for both XY modes. Hilochic physically worked at 30 mm/s from Studio and at 50 mm/s from DrawingBot Free Sketch Lines on my standard K2. Supplied Creality/Alpura sample G-code remains at 20 mm/s. Start slower with a different pen.
 - Z moves stay at **3 mm/s** (`F180`) for the **1.4 mm lift**: contact Z20, lifted Z21.4.
 - Canvas: **195 × 244 mm**, absolute head bounds **X45–240 / Y11–255**. Pen is left of the nozzle; keep the paper in the guide's measured position.
 
 ### DrawingBot Free: import the updated presets
 
-Import [Drawing Area](presets/drawingbot/K2_Drawing_Area.json) as `K2_MarvPlotter_195x244`, and [G-code settings](presets/drawingbot/K2_MarvPlotter.json) as `K2_MarvPlotter_Z20_20mm`. **Re-import this revision even if your XY speed was already 20 mm/s: it now uses Z21.4 lift and final Z120 bed removal. Re-export old jobs; already-uploaded files do not change automatically.**
+Import [Drawing Area](presets/drawingbot/K2_Drawing_Area.json) as `K2_MarvPlotter_195x244`, and [G-code settings](presets/drawingbot/K2_MarvPlotter.json) as `K2_MarvPlotter_Z20_50mm`. **Re-import this revision and select Z20_50mm: XY speed is 50 mm/s, lift remains Z21.4 and final removal remains Z120. Re-export old jobs; already-uploaded files do not change automatically.**
 
 Use Original Sizing **off**; mm; 195 × 244; zero padding; Scale to fit. Export offsets are X45/Y11; Center Zero Point is off. Saved projects can override defaults: confirm this preset at export.
 
 | G-code field | Required contents |
 | :--- | :--- |
-| Start | `G21`, `G90`, `G0 Z21.4 F180`, `G0 F1200` |
-| Pen Down | `G0 Z20 F180`, `G1 F1200` |
-| Pen Up | `G0 Z21.4 F180`, `G0 F1200` |
+| Start | `G21`, `G90`, `G0 Z21.4 F180`, `G0 F3000` |
+| Pen Down | `G0 Z20 F180`, `G1 F3000` |
+| Pen Up | `G0 Z21.4 F180`, `G0 F3000` |
 | End | `G0 Z21.4 F180`, `G0 Z120 F180`, `M400` |
 | Layer Start / End | Empty |
 
 DrawingBot's generic default start includes `G28`; **our preset replaces it**. Select the actual K2 preset, not the generic defaults. Do not add `START_PRINT`, `END_PRINT`, homing or calibration to drawing headers. If presets arrive from Creality Cloud as `.txt`, rename them to `.json` before import. Cloud command files (setup, Creality and Alpura) arriving as `.txt` must instead be renamed to `.gcode` before Jobs upload.
+
+To repeat the tested PNG workflow: **File → Import Image → Sketch Lines → one active pen → Start → Export per/drawing → GCode File**. Select `K2_MarvPlotter_Z20_50mm` in **Confirm GCode Settings**, then upload through **Creality Print → K2 MarvPlotter → Jobs → Print** after setup/refitting. Special → Original Grayscale provides a single pen. For a centered 120 mm-wide PNG in the unchanged 195 × 244 area, set all four padding values to 37.5 mm. Save with one `.gcode` extension.
 
 ## Crisp lines and fills
 

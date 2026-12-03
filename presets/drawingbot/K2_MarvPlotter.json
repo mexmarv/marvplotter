@@ -2,22 +2,22 @@
   "presetType": "gcode_settings",
   "version": "2.0",
   "presetSubType": "User",
-  "presetName": "K2_MarvPlotter_Z20_20mm",
+  "presetName": "K2_MarvPlotter_Z20_50mm",
   "enabled": true,
   "userCreated": true,
   "data": {
     "settings": {
       "gcodeCommentType": "Semi-Colons ;",
-      "gcodePenDownCode": "G0 Z20 F180\nG1 F1200",
+      "gcodePenDownCode": "G0 Z20 F180\nG1 F3000",
       "gcodeStartLayerCode": "",
-      "gcodeStartCode": "; K2 MarvPlotter DRAWING ONLY - already homed and pen fitted at Z20.\nG21\nG90\nG0 Z21.4 F180\nG0 F1200",
+      "gcodeStartCode": "; K2 MarvPlotter DRAWING ONLY - already homed and pen fitted at Z20.\nG21\nG90\nG0 Z21.4 F180\nG0 F3000",
       "gcodeEndCode": "G0 Z21.4 F180\nG0 Z120 F180\nM400",
       "gcodeOffsetY": "11.0",
       "gcodeOffsetX": "45.0",
       "gcodeEnableFlattening": "true",
       "gcodeEndLayerCode": "",
       "gcodeUnits": "mm",
-      "gcodePenUpCode": "G0 Z21.4 F180\nG0 F1200",
+      "gcodePenUpCode": "G0 Z21.4 F180\nG0 F3000",
       "gcodeCenterZeroPoint": "false",
       "gcodeCurveFlatness": "0.05"
     }
