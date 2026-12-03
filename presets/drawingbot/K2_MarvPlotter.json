@@ -10,14 +10,14 @@
       "gcodeCommentType": "Semi-Colons ;",
       "gcodePenDownCode": "G0 Z20 F180\nG1 F1200",
       "gcodeStartLayerCode": "",
-      "gcodeStartCode": "; K2 MarvPlotter DRAWING ONLY - already homed and pen fitted at Z20.\nG21\nG90\nG0 Z21 F180\nG0 F1200",
-      "gcodeEndCode": "G0 Z21 F180\nM400",
+      "gcodeStartCode": "; K2 MarvPlotter DRAWING ONLY - already homed and pen fitted at Z20.\nG21\nG90\nG0 Z21.4 F180\nG0 F1200",
+      "gcodeEndCode": "G0 Z21.4 F180\nG0 Z120 F180\nM400",
       "gcodeOffsetY": "11.0",
       "gcodeOffsetX": "45.0",
       "gcodeEnableFlattening": "true",
       "gcodeEndLayerCode": "",
       "gcodeUnits": "mm",
-      "gcodePenUpCode": "G0 Z21 F180\nG0 F1200",
+      "gcodePenUpCode": "G0 Z21.4 F180\nG0 F1200",
       "gcodeCenterZeroPoint": "false",
       "gcodeCurveFlatness": "0.05"
     }

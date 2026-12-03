@@ -12,7 +12,17 @@ A printable replacement case, a pen and a new creative job for your printer. **S
 2. **Prepare once, with the pen out:** home and fit the pen at Z20 using the [setup guide](https://mexmarv.github.io/marvplotter/instructions/). If already homed and fitted, skip preparation. Never run homing or setup with the pen installed.
 3. **Draw:** open [Studio](https://mexmarv.github.io/marvplotter/studio/), load SVG/PNG, generate paths, then export `.gcode`. Upload through **Creality Print → K2 MarvPlotter → Jobs → Print**.
 
-**Drawing jobs do not calibrate, home, heat, clean or extrude.** They lift to Z21, draw at the fitted Z20 height, and finish lifted in place. The separate [pen-out setup file](gcode/setup/01_Calibrate_NO_PEN.gcode) is preparation only and uses stock homing routines; do not use it as a drawing.
+**Drawing jobs do not calibrate, home, heat, clean or extrude.** They lift to Z21.4, draw at the fitted Z20 height, and finish with the bed at Z120, about 10 cm below contact, for paper removal. The separate [pen-out setup file](gcode/setup/01_Calibrate_NO_PEN.gcode) is preparation only and uses stock homing routines; do not use it as a drawing.
+
+## Remove the paper, then draw again
+
+At the end of each new drawing the pen lifts to **Z21.4** (1.4 mm clearance), then the bed lowers to **Z120**, about **100 mm below the fitted contact level**. The head does not park in XY. Wait for completion before reaching in; the final lowering takes about 33 seconds at the gentle 3 mm/s Z speed.
+
+For another sheet of the same thickness, **you do not need setup again** if the printer stayed powered, **XYZ still show homed**, the pen clamp has not moved, and no axis lost position. Secure the paper and run the next updated drawing: its first move returns to Z21.4, then it travels and draws. **Do not press Home with the pen installed.**
+
+If the printer restarted, motors were disabled by idle timeout, an emergency stop/reference loss occurred, the pen/paper thickness changed, or you cannot confirm the reference: **remove the pen, run pen-out setup and fit again**. Nothing in these files disables motors or changes idle-timeout settings. See [Klipper idle-timeout behavior](https://www.klipper3d.org/Config_Reference.html#idle_timeout).
+
+The fitting location is now **X239 / Y25 / Z20**, moving it **19 mm toward the back** from Y6 for easier access to the cover and pen. That revised position and the new removal move have not been physically tested in this update.
 
 ## Download just what you need
 
@@ -31,24 +41,24 @@ The website offers direct file downloads. **Code → Download ZIP** downloads th
 
 - **20 mm/s for drawing AND lifted XY travel**, in Studio, the supplied DrawingBot preset and drawing samples. `F1200` = 20 mm/s.
 - Studio offers **30 mm/s** (`F1800`) as an optional faster setting for both XY modes. It has not yet had a physical plot test.
-- Z moves stay at **3 mm/s** (`F180`) for the **1 mm lift**: contact Z20, lifted Z21.
+- Z moves stay at **3 mm/s** (`F180`) for the **1.4 mm lift**: contact Z20, lifted Z21.4.
 - Canvas: **195 × 244 mm**, absolute head bounds **X45–240 / Y11–255**. Pen is left of the nozzle; keep the paper in the guide's measured position.
 
 ### DrawingBot Free: import the updated presets
 
-Import [Drawing Area](presets/drawingbot/K2_Drawing_Area.json) as `K2_MarvPlotter_195x244`, and [G-code settings](presets/drawingbot/K2_MarvPlotter.json) as `K2_MarvPlotter_Z20_20mm`. **Re-import the updated G-code preset if you have an older copy with 10 mm/s travel.**
+Import [Drawing Area](presets/drawingbot/K2_Drawing_Area.json) as `K2_MarvPlotter_195x244`, and [G-code settings](presets/drawingbot/K2_MarvPlotter.json) as `K2_MarvPlotter_Z20_20mm`. **Re-import this revision even if your XY speed was already 20 mm/s: it now uses Z21.4 lift and final Z120 bed removal. Re-export old jobs; already-uploaded files do not change automatically.**
 
 Use Original Sizing **off**; mm; 195 × 244; zero padding; Scale to fit. Export offsets are X45/Y11; Center Zero Point is off. Saved projects can override defaults: confirm this preset at export.
 
 | G-code field | Required contents |
 | :--- | :--- |
-| Start | `G21`, `G90`, `G0 Z21 F180`, `G0 F1200` |
+| Start | `G21`, `G90`, `G0 Z21.4 F180`, `G0 F1200` |
 | Pen Down | `G0 Z20 F180`, `G1 F1200` |
-| Pen Up | `G0 Z21 F180`, `G0 F1200` |
-| End | `G0 Z21 F180`, `M400` |
+| Pen Up | `G0 Z21.4 F180`, `G0 F1200` |
+| End | `G0 Z21.4 F180`, `G0 Z120 F180`, `M400` |
 | Layer Start / End | Empty |
 
-DrawingBot's generic default start includes `G28`; **our preset replaces it**. Select the actual K2 preset, not the generic defaults. Do not add `START_PRINT`, `END_PRINT`, homing or calibration to drawing headers. If presets arrive from Creality Cloud as `.txt`, rename them to `.json` before import. Cloud setup/Creality command files arriving as `.txt` must instead be renamed to `.gcode` before Jobs upload.
+DrawingBot's generic default start includes `G28`; **our preset replaces it**. Select the actual K2 preset, not the generic defaults. Do not add `START_PRINT`, `END_PRINT`, homing or calibration to drawing headers. If presets arrive from Creality Cloud as `.txt`, rename them to `.json` before import. Cloud command files (setup, Creality and Alpura) arriving as `.txt` must instead be renamed to `.gcode` before Jobs upload.
 
 ## Crisp lines and fills
 
